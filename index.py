@@ -1,4 +1,4 @@
 a=1 
-b='swayam'
+c=67
 print(a)
-print(b)
+print(c)
